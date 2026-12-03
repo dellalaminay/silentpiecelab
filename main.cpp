@@ -1,16 +1,6 @@
 #include <string>
 #include <vector>
 
-void count_bits() {
-    unsigned int n = 0b10110101u;
-    int bits = 0;
-    while (n != 0) {
-        bits += static_cast<int>(n & 1u);
-        n >>= 1;
-    }
-    (void)bits;
-}
-
 void mod_cycle() {
     int acc = 0;
     for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
@@ -31,17 +21,18 @@ void triangular_number() {
 }
 
 extern "C" int cobalt_willow();
-extern "C" void radiant_harbor();
-extern "C" void ivory_spruce();
-extern "C" void quiet_hollow();
+extern "C" void serene_grove();
+extern "C" void subtle_lantern();
+extern "C" void prime_meadow();
+extern "C" void golden_marble();
 
 int main() {
-    count_bits();
     mod_cycle();
     leading_zeros();
     triangular_number();
-    radiant_harbor();
-    ivory_spruce();
-    quiet_hollow();
+    serene_grove();
+    subtle_lantern();
+    prime_meadow();
+    golden_marble();
     return cobalt_willow();
 }
